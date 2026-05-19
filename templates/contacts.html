@@ -1,0 +1,126 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="pt-40 pb-24 bg-[#f7f7f7] min-h-screen px-10">
+
+    <div class="max-w-6xl mx-auto">
+
+        <div class="grid lg:grid-cols-4 gap-16 items-start">
+
+            <!-- LOGO / TITLE -->
+
+            <div>
+
+                <h1 class="text-6xl leading-tight font-semibold text-black">
+                    Lux <span class="text-[#8b6bb3]">Beauty</span><br>
+                    Lounge
+                </h1>
+
+            </div>
+
+            <!-- LOCATION -->
+
+            <div>
+
+                <h2 class="uppercase text-2xl font-semibold mb-10 text-black">
+                    Наше расположение
+                </h2>
+
+                <div class="space-y-10 text-gray-700 text-xl">
+
+                    <div class="flex gap-5">
+
+                        <div class="text-[#8b6bb3] text-3xl">
+                            ⊙
+                        </div>
+
+                        <div>
+                            Наурызбайский район,<br>
+                            Аскарова 10
+                        </div>
+
+                    </div>
+
+                    <div class="flex gap-5">
+
+                        <div class="text-[#8b6bb3] text-3xl">
+                            ◷
+                        </div>
+
+                        <div>
+                            ПН-ВС 10:00-22:00
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONTACTS -->
+
+            <div>
+
+                <h2 class="uppercase text-2xl font-semibold mb-10 text-black">
+                    Наши контакты
+                </h2>
+
+                <div class="space-y-10 text-gray-700 text-xl">
+
+                    <div class="flex gap-5">
+
+                        <div class="text-[#8b6bb3] text-3xl">
+                            ☏
+                        </div>
+
+                        <div>
+                            +7 702 215 4224<br>
+                            +7 707 497 2033
+                        </div>
+
+                    </div>
+
+                    <div class="flex gap-5">
+
+                        <div class="text-[#8b6bb3] text-3xl">
+                            ✉
+                        </div>
+
+                        <div>
+                            info@kara.kz
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SUBSCRIBE -->
+
+            <div>
+
+                <h2 class="uppercase text-2xl font-semibold mb-10 text-black">
+                    Следите за нами
+                </h2>
+
+                <input
+                    type="email"
+                    placeholder="Введите Ваш email..."
+                    class="w-full border border-gray-300 rounded-full px-6 py-4 bg-transparent outline-none text-lg"
+                >
+
+                <button class="mt-6 bg-[#8b6bb3] text-white px-10 py-4 rounded-full uppercase tracking-wide hover:opacity-90 transition-all">
+                    Подписаться
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
